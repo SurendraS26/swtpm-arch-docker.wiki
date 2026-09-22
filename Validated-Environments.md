@@ -44,11 +44,3 @@ Fedora 44 Workstation running inside a QEMU/KVM VM.
 
 ![Fedora](https://raw.githubusercontent.com/SurendraS26/swtpm-arch-docker/refs/heads/main/screenshots/fedora.png)
 
-
-References
-----------
-- Project repo — https://github.com/SurendraS26/swtpm-arch-docker
-- SWTPM — https://github.com/stefanberger/swtpm
-- libtpms — https://github.com/stefanberger/libtpms
-- tpm2-tools — https://github.com/tpm2-software/tpm2-tools
-- TCG TPM 2.0 Library Specification — https://trustedcomputinggroup.org/resource/tpm-library-specification/
