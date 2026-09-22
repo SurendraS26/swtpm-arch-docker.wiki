@@ -1,5 +1,5 @@
-Technical Background: TPM & Attestation
-=======================================
+Documentation on Trusted Platform Module
+========================================
 
 This page covers the theoretical foundations behind `swtpm-arch-docker`
 
