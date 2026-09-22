@@ -19,7 +19,7 @@ It is a secure crypto processor used to store keys, measure boot state (PCR's), 
 |`2321`| TPM command server |
 |`2322`| Control channel |
 
-> This image packages that emulator inside Arch Linux, so it can be dropped into any Docker host.
+> This image packages that emulator inside Arch Linux, so it can be used on any Docker host.
 
 ---
 
